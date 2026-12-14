@@ -2,18 +2,18 @@ format = 2
 
 [effect]
 id = "concat.remove-black"
-name = "Remove Black"
+name = "移除黑色背景"
 kind = "effect"
-category = "Cutout"
+category = "抠像"
 order = 60
 intensity = "strength"
-description = "Takes out a black background - fire, sparks, smoke, light leaks or a logo shot on black - keeping its glow as see-through light, with no dark fringe, over whatever is beneath and in an export with transparency."
+description = "移除黑色背景，同时保留火焰、火花、烟雾、漏光或黑底 Logo 的发光部分，使其成为透明光效叠加在下方画面上；导出时也可保留透明通道，避免出现暗色边缘。"
 
 # The level of the picture taken for black, so a lifted black, grain and a
 # compressed stream's noise go with it.
 [[param]]
 key = "threshold"
-label = "Black level"
+label = "黑场阈值"
 min = 0
 max = 50
 default = 4
@@ -25,7 +25,7 @@ unit = "%"
 # parts more solid.
 [[param]]
 key = "strength"
-label = "Strength"
+label = "保留强度"
 min = 50
 max = 400
 default = 100

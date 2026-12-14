@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.vintage"
-name = "Vintage"
+name = "复古胶片"
 kind = "filter"
-category = "Retro"
+category = "复古"
 order = 40
 intensity = "age"
-description = "A seventies print: matte blacks and whites, colour faded, greens gone to yellow, a soft vignette."
+description = "模拟七十年代印刷照片：黑白场呈现哑光质感，色彩褪去，绿色转为黄色，并加入柔和暗角。"
 
 [[param]]
 key = "age"
-label = "Age"
+label = "年代感"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "tint"
-label = "Tint"
+label = "色彩倾向"
 min = 0
 max = 100
 default = 50

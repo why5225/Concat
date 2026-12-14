@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.spooky"
-name = "Spooky"
+name = "惊悚氛围"
 kind = "filter"
-category = "Stylised"
+category = "风格化"
 order = 54
 intensity = "dread"
-description = "Drained colour, a green-cyan cast, a hard toe, and a heavy vignette. For the season."
+description = "降低色彩饱和度，加入青绿色偏色，强化暗部对比并加重暗角，营造惊悚氛围。"
 
 [[param]]
 key = "dread"
-label = "Dread"
+label = "惊悚强度"
 min = 0
 max = 100
 default = 60

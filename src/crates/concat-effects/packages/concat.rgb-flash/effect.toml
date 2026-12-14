@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.rgb-flash"
-name = "RGB Flash"
+name = "RGB闪色"
 kind = "effect"
-category = "Flash"
+category = "光效"
 shelves = ["Glitch"]
 order = 5
 intensity = "amount"
-description = "Red, green and blue jump apart in a bright hit and snap back, again and again."
+description = "红、绿、蓝在一次明亮冲击中错位分离，然后迅速归位，反复出现。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 70
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "/s"
 min = 0.5
 max = 8
@@ -33,7 +33,7 @@ default = 2
 
 [[param]]
 key = "split"
-label = "Split"
+label = "分离程度"
 unit = "%"
 min = 0
 max = 100

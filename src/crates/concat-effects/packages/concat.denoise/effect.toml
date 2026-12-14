@@ -1,15 +1,15 @@
 [effect]
 id = "concat.denoise"
-name = "Noise Reduction"
+name = "音频降噪"
 kind = "audio"
-category = "Clean"
+category = "清理"
 order = 41
 intensity = "strength"
-description = "Takes the hum and hiss out from under the voice."
+description = "去除人声底噪中的嗡鸣声和嘶嘶声。"
 
 [[param]]
 key = "strength"
-label = "Strength"
+label = "降噪强度"
 min = 0
 max = 100
 default = 50

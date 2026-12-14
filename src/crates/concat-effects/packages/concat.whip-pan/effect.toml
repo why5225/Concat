@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.whip-pan"
-name = "Whip Pan"
+name = "甩镜转场"
 kind = "transition"
-category = "Wipe"
+category = "擦除"
 order = 14
-description = "The camera whips sideways so fast the frame smears, and lands on the next shot."
+description = "摄影机以极快速度横向甩动，使画面产生强烈拖影，并在运动结束时切换到下一个镜头。"
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "%"
 min = 20
 max = 100

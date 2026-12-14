@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.scan-lines"
-name = "Scan Lines"
+name = "扫描线"
 kind = "effect"
-category = "Retro"
+category = "复古"
 shelves = ["Glitch"]
 order = 4
 intensity = "strength"
-description = "Dark lines across the picture, as on an old screen: as many, as thick and as dark as you like, still or drifting, every other line dimming in turn."
+description = "画面上的深色横线，如同旧屏幕：数量、粗细、深浅可调，可静止或滚动，隔行交替变暗。"
 
 [[param]]
 key = "count"
-label = "Count"
+label = "行数"
 min = 60
 max = 720
 step = 1
@@ -23,7 +23,7 @@ default = 180
 
 [[param]]
 key = "thickness"
-label = "Thickness"
+label = "粗细"
 unit = "%"
 min = 10
 max = 90
@@ -32,7 +32,7 @@ default = 45
 
 [[param]]
 key = "strength"
-label = "Strength"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -41,7 +41,7 @@ default = 50
 
 [[param]]
 key = "roll"
-label = "Roll"
+label = "滚动"
 unit = "%"
 min = 0
 max = 100
@@ -50,7 +50,7 @@ default = 0
 
 [[param]]
 key = "interlace"
-label = "Interlace"
+label = "隔行"
 unit = "%"
 min = 0
 max = 100
@@ -64,3 +64,4 @@ entry = "effect.wgsl"
 # fewer, wider lines show what the effect does.
 [card]
 params = { count = 110 }
+

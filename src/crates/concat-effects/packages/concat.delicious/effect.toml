@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.delicious"
-name = "Delicious"
+name = "美味"
 kind = "filter"
-category = "Food"
+category = "美食"
 order = 54
-description = "Warm and saturated, the appetising push every food shot wants."
+description = "为美食画面增加温暖感和饱和度，让食物看起来更诱人。"
 
 [wgsl]
 entry = "effect.wgsl"

@@ -5,18 +5,18 @@ format = 2
 
 [effect]
 id = "concat.page-curl"
-name = "Page Curl"
+name = "翻页"
 kind = "transition"
-category = "Wipe"
+category = "擦除"
 order = 22
-description = "The last shot lifts like a page and rolls back over itself, its pale underside showing, to uncover the next shot beneath - from a bottom corner, or straight across from a side."
+description = "上一个镜头像书页一样掀起并向后卷回，露出浅色的背面，从而显现下方的下一个镜头；可从底部一角翻起，也可从一侧平直翻过。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 values = [0, 1, 2, 3]
-labels = ["From Bottom Right", "From Bottom Left", "From the Right", "From the Left"]
+labels = ["从右下角", "从左下角", "从右侧", "从左侧"]
 default = 0
 min = 0
 max = 3

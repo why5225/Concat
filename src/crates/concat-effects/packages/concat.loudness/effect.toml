@@ -1,15 +1,15 @@
 [effect]
 id = "concat.loudness"
-name = "Normalize Loudness"
+name = "响度标准化"
 kind = "audio"
-category = "Clean"
+category = "清理"
 order = 40
 intensity = "target"
-description = "Brings the whole clip to one loudness, the way broadcast and the platforms expect."
+description = "将整个片段调整到统一响度，符合广播和各类内容平台的响度要求。"
 
 [[param]]
 key = "target"
-label = "Target"
+label = "目标响度"
 min = -30
 max = -12
 default = -23

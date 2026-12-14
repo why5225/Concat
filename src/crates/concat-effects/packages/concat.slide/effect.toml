@@ -2,18 +2,18 @@ format = 2
 
 [effect]
 id = "concat.slide"
-name = "Slide"
+name = "滑动转场"
 kind = "transition"
-category = "Slide"
+category = "滑动"
 order = 4
-description = "The next shot glides in over the last one and settles, casting a soft shadow on the shot it covers."
+description = "下一个镜头从指定方向滑入并停稳，同时在被覆盖的画面上投下柔和阴影。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 values = [0, 1, 2, 3]
-labels = ["Left", "Right", "Up", "Down"]
+labels = ["向左", "向右", "向上", "向下"]
 default = 0
 min = 0
 max = 3

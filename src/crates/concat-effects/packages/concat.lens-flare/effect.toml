@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.lens-flare"
-name = "Lens Flare"
+name = "镜头光晕"
 kind = "effect"
-category = "Light"
+category = "光效"
 shelves = ["Featured"]
 order = 10
 intensity = "amount"
-description = "A bright light shining into the lens: a glowing source, a streak across it, a faint ring, and reflections strung through the middle of the frame."
+description = "强光射入镜头：发光光源、横向光带、微弱光环，以及贯穿画面中部的一串反射光斑。"
 
 [[param]]
 key = "amount"
-label = "Brightness"
+label = "亮度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 70
 
 [[param]]
 key = "x"
-label = "Light X"
+label = "光源横向位置"
 unit = "%"
 min = 0
 max = 100
@@ -33,7 +33,7 @@ default = 72
 
 [[param]]
 key = "y"
-label = "Light Y"
+label = "光源纵向位置"
 unit = "%"
 min = 0
 max = 100
@@ -42,7 +42,7 @@ default = 26
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "暖色程度"
 unit = "%"
 min = 0
 max = 100

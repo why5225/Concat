@@ -5,25 +5,25 @@ format = 2
 
 [effect]
 id = "concat.blinds"
-name = "Blinds"
+name = "百叶窗"
 kind = "transition"
-category = "Wipe"
+category = "擦除"
 order = 21
-description = "The frame turns over in strips like window blinds, one after another, the next shot on their backs."
+description = "画面像百叶窗一样成条翻转，依次切换，下一个镜头藏在条带背面。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 values = [0, 1]
-labels = ["Across", "Down"]
+labels = ["横向", "纵向"]
 default = 0
 min = 0
 max = 1
 
 [[param]]
 key = "count"
-label = "Strips"
+label = "条带数"
 type = "int"
 min = 3
 max = 24

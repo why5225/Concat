@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.old-film"
-name = "Old Film"
+name = "老电影"
 kind = "effect"
-category = "Film"
+category = "胶片"
 shelves = ["Retro"]
 order = 1
 intensity = "age"
-description = "Film run through an old projector: faded warm colour, grain, dark corners, a frame that weaves and flickers, scratches and dust."
+description = "老放映机播放的胶片：褪色暖调、颗粒、暗角、画面抖动闪烁，以及划痕和灰尘。"
 
 [[param]]
 key = "age"
-label = "Age"
+label = "老化程度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 60
 
 [[param]]
 key = "scratches"
-label = "Scratches and Dust"
+label = "划痕与灰尘"
 unit = "%"
 min = 0
 max = 100
@@ -33,7 +33,7 @@ default = 50
 
 [[param]]
 key = "grain"
-label = "Grain"
+label = "颗粒"
 unit = "%"
 min = 0
 max = 100

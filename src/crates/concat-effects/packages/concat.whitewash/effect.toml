@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.whitewash"
-name = "Whitewash"
+name = "清透泛白"
 kind = "filter"
-category = "Everyday"
+category = "日常"
 order = 17
 intensity = "matte"
-description = "Bright and matte: whites soft and cool, blacks lifted well off the floor, colour quiet. The clean minimal look of a white room."
+description = "明亮的哑光效果：柔化并冷却白色，明显抬高黑位，降低色彩浓度，呈现干净简约的白色空间质感。"
 
 [[param]]
 key = "matte"
-label = "Matte"
+label = "哑光强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "cool"
-label = "Cool"
+label = "冷色程度"
 min = 0
 max = 100
 default = 40

@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.glitch"
-name = "Glitch"
+name = "画面故障"
 kind = "effect"
-category = "Glitch"
+category = "故障"
 shelves = ["Featured"]
 order = 1
 intensity = "amount"
-description = "A broken signal: blocks of the picture jump sideways, lines tear, colours slip apart and scan lines show."
+description = "信号故障：画面块横向跳移、线条撕裂、色彩错位，并出现扫描线。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 60
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "/s"
 min = 1
 max = 30
@@ -33,7 +33,7 @@ default = 10
 
 [[param]]
 key = "split"
-label = "Colour Split"
+label = "色彩分离"
 unit = "%"
 min = 0
 max = 100

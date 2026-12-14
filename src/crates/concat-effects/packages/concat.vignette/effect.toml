@@ -2,18 +2,18 @@ format = 2
 
 [effect]
 id = "concat.vignette"
-name = "Vignette"
+name = "暗角"
 version = 2
 kind = "effect"
-category = "Stylize"
+category = "风格化"
 order = 40
 intensity = "strength"
 aliases = ["vignette"]
-description = "Darkened corners that draw the eye to the middle."
+description = "压暗画面四角，将观众视线引导至画面中央。"
 
 [[param]]
 key = "strength"
-label = "Strength"
+label = "暗角强度"
 min = 10
 max = 100
 default = 50

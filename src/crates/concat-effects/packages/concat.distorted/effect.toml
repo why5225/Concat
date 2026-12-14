@@ -1,15 +1,15 @@
 [effect]
 id = "concat.distorted"
-name = "Distorted"
+name = "失真音效"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 26
 intensity = "drive"
-description = "Driven hard and clipped."
+description = "大幅增强驱动效果，并对声音进行削波失真处理。"
 
 [[param]]
 key = "drive"
-label = "Drive"
+label = "驱动强度"
 min = 0
 max = 100
 default = 50

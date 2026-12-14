@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.light-leak-transition"
-name = "Light Leak"
+name = "暖光漏光"
 kind = "transition"
-category = "Light"
+category = "光效"
 order = 13
-description = "A wash of warm light flares across the frame and the next shot is left behind it as it passes."
+description = "一片温暖的光线横扫画面，并在光线经过后显露下一个镜头。"
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "暖色程度"
 unit = "%"
 min = 0
 max = 100

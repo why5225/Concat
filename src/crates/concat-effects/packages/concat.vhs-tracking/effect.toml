@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.vhs-tracking"
-name = "VHS Tracking"
+name = "录像带追踪"
 kind = "effect"
-category = "Retro"
+category = "复古"
 shelves = ["Glitch"]
 order = 2
 intensity = "wear"
-description = "A worn tape playing back: the picture wobbles, a band of torn lines rolls down the frame, colours smear and the bottom edge frays."
+description = "磨损录像带播放：画面抖动，一条撕裂的横向条带滚动而下，色彩拖影，底边磨损。"
 
 [[param]]
 key = "wear"
-label = "Wear"
+label = "磨损程度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 60
 
 [[param]]
 key = "tracking"
-label = "Rolling Band"
+label = "滚动条带"
 unit = "%"
 min = 0
 max = 100
@@ -33,7 +33,7 @@ default = 60
 
 [[param]]
 key = "noise"
-label = "Noise"
+label = "噪点"
 unit = "%"
 min = 0
 max = 100
@@ -42,3 +42,4 @@ default = 50
 
 [wgsl]
 entry = "effect.wgsl"
+

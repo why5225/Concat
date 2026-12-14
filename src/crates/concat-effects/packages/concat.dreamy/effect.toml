@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.dreamy"
-name = "Dreamy"
+name = "梦幻柔光"
 kind = "filter"
-category = "Vibe"
+category = "氛围"
 order = 66
-description = "A soft, hazy bloom over lifted pastel blacks."
+description = "在提亮的柔和粉彩暗部上叠加朦胧光晕，营造梦幻氛围。"
 
 [wgsl]
 entry = "effect.wgsl"

@@ -1,16 +1,16 @@
 [effect]
 id = "concat.hall"
-name = "Hall"
+name = "音乐厅混响"
 kind = "audio"
-category = "Space"
+category = "空间"
 order = 32
 intensity = "size"
 aliases = ["hall"]
-description = "A concert hall: long, even reflections."
+description = "模拟音乐厅空间，营造悠长而均匀的反射混响。"
 
 [[param]]
 key = "size"
-label = "Size"
+label = "空间大小"
 min = 0
 max = 100
 default = 50

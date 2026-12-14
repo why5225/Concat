@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.indie"
-name = "Indie"
+name = "独立电影"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 36
 intensity = "amount"
-description = "Muted and green-teal through the midtones, a gentle film curve, warmth only where a face is. The quiet grade of an indie film."
+description = "在中间调中融入低饱和的青绿色，配合柔和的胶片曲线，并仅在人物面部保留暖色，呈现安静克制的独立电影影调。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 min = 0
 max = 100
 default = 60

@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.wet-street"
-name = "Wet Street"
+name = "雨后街景"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 38
 intensity = "haze"
-description = "Cool, hazy and drained, with the wet reflections lifted and blooming. Street-level walks at the end of the day."
+description = "营造冷色、朦胧且低饱和的氛围，同时提亮湿润路面的反射并增强光晕，适合傍晚时分的街头漫步画面。"
 
 [[param]]
 key = "haze"
-label = "Haze"
+label = "朦胧强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "chill"
-label = "Chill"
+label = "冷色程度"
 min = 0
 max = 100
 default = 50

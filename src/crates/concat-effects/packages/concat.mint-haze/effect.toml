@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.mint-haze"
-name = "Mint Haze"
+name = "薄荷朦胧"
 kind = "filter"
-category = "Stylised"
+category = "风格化"
 order = 53
 intensity = "amount"
-description = "Soft green through the midtones and whites, colour muted, a light matte. The trend look, gentle enough for a face."
+description = "在中间调和白色中融入柔和的绿色，降低整体饱和度并加入轻微哑光质感。呈现时尚清新的色调，同时保持人物面部自然。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 min = 0
 max = 100
 default = 60

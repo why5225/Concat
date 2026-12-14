@@ -2,12 +2,12 @@ format = 2
 
 [effect]
 id = "concat.adjust"
-name = "Adjust"
+name = "画面调整"
 kind = "filter"
-category = "Adjust"
+category = "调整"
 order = 0
 intensity = "exposure"
-description = "The manual colour panel every picture clip carries: exposure, tone, balance, sharpness and edge."
+description = "用于手动调整画面：曝光、色温、色调、饱和度、明暗、锐度、褪色、暗角、色轮与曲线。"
 
 # Three groups, in the order the panel lists them. Colour: temperature in
 # kelvin with 6500 the picture as shot, tint green to magenta, saturation
@@ -27,7 +27,7 @@ version = 2
 [[param]]
 key = "temperature"
 group = "Color"
-label = "Temperature"
+label = "色温"
 min = 2000
 max = 11000
 default = 6500
@@ -37,7 +37,7 @@ unit = "K"
 [[param]]
 key = "tint"
 group = "Color"
-label = "Tint"
+label = "色调"
 min = -100
 max = 100
 default = 0
@@ -47,7 +47,7 @@ unit = "%"
 [[param]]
 key = "saturation"
 group = "Color"
-label = "Saturation"
+label = "饱和度"
 min = -100
 max = 100
 default = 0
@@ -57,7 +57,7 @@ unit = "%"
 [[param]]
 key = "exposure"
 group = "Lightness"
-label = "Exposure"
+label = "曝光"
 min = -3
 max = 3
 default = 0
@@ -67,7 +67,7 @@ unit = "EV"
 [[param]]
 key = "brightness"
 group = "Lightness"
-label = "Brightness"
+label = "亮度"
 min = -100
 max = 100
 default = 0
@@ -77,7 +77,7 @@ unit = "%"
 [[param]]
 key = "contrast"
 group = "Lightness"
-label = "Contrast"
+label = "对比度"
 min = -100
 max = 100
 default = 0
@@ -87,7 +87,7 @@ unit = "%"
 [[param]]
 key = "highlights"
 group = "Lightness"
-label = "Highlights"
+label = "高光"
 min = -100
 max = 100
 default = 0
@@ -97,7 +97,7 @@ unit = "%"
 [[param]]
 key = "shadows"
 group = "Lightness"
-label = "Shadows"
+label = "阴影"
 min = -100
 max = 100
 default = 0
@@ -107,7 +107,7 @@ unit = "%"
 [[param]]
 key = "whites"
 group = "Lightness"
-label = "Whites"
+label = "白色"
 min = -100
 max = 100
 default = 0
@@ -117,7 +117,7 @@ unit = "%"
 [[param]]
 key = "blacks"
 group = "Lightness"
-label = "Blacks"
+label = "黑色"
 min = -100
 max = 100
 default = 0
@@ -127,7 +127,7 @@ unit = "%"
 [[param]]
 key = "sharpen"
 group = "Effects"
-label = "Sharpen"
+label = "锐化"
 min = 0
 max = 100
 default = 0
@@ -137,7 +137,7 @@ unit = "%"
 [[param]]
 key = "fade"
 group = "Effects"
-label = "Fade"
+label = "褪色"
 min = 0
 max = 100
 default = 0
@@ -147,7 +147,7 @@ unit = "%"
 [[param]]
 key = "vignette"
 group = "Effects"
-label = "Vignette"
+label = "暗角"
 min = 0
 max = 100
 default = 0
@@ -157,7 +157,7 @@ unit = "%"
 [[param]]
 key = "lift"
 group = "Wheels"
-label = "Lift"
+label = "阴影提升"
 type = "wheel"
 min = -1
 max = 1
@@ -168,7 +168,7 @@ animate = true
 [[param]]
 key = "gamma"
 group = "Wheels"
-label = "Gamma"
+label = "伽马"
 type = "wheel"
 min = -1
 max = 1
@@ -179,7 +179,7 @@ animate = true
 [[param]]
 key = "gain"
 group = "Wheels"
-label = "Gain"
+label = "增益"
 type = "wheel"
 min = -1
 max = 1
@@ -190,25 +190,25 @@ animate = true
 [[param]]
 key = "luma"
 group = "Curves"
-label = "Luma"
+label = "明度"
 type = "curve"
 
 [[param]]
 key = "red"
 group = "Curves"
-label = "Red"
+label = "红色"
 type = "curve"
 
 [[param]]
 key = "green"
 group = "Curves"
-label = "Green"
+label = "绿色"
 type = "curve"
 
 [[param]]
 key = "blue"
 group = "Curves"
-label = "Blue"
+label = "蓝色"
 type = "curve"
 
 [wgsl]

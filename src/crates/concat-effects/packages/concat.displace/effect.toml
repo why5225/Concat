@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.displace"
-name = "Displace"
+name = "位移扭曲"
 kind = "effect"
-category = "Distort"
+category = "扭曲"
 shelves = ["Retro"]
 order = 30
 intensity = "amount"
-description = "The picture pushed about by a moving ripple: shimmering heat rising off a road, water rolling under glass, rough turbulence, or a clean wave."
+description = "移动的波纹推动画面：像路面升腾的热浪、玻璃下流动的水、剧烈湍流，或一道干净的波浪。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 50
 
 [[param]]
 key = "size"
-label = "Size"
+label = "尺寸"
 unit = "%"
 min = 0
 max = 100
@@ -33,7 +33,7 @@ default = 50
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "%"
 min = 0
 max = 100
@@ -42,10 +42,10 @@ default = 40
 
 [[param]]
 key = "style"
-label = "Style"
+label = "样式"
 type = "enum"
 values = [0, 1, 2, 3]
-labels = ["Heat Haze", "Water", "Turbulence", "Wave"]
+labels = ["热浪", "水面", "湍流", "波浪"]
 default = 1
 min = 0
 max = 3

@@ -1,16 +1,16 @@
 [effect]
 id = "concat.radio"
-name = "Radio"
+name = "收音机音效"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 24
 intensity = "noise"
 aliases = ["radio"]
-description = "A small speaker on a long wave: narrow band, a little crunch."
+description = "模拟小型收音机的声音：缩窄频段，并加入少量失真颗粒感。"
 
 [[param]]
 key = "noise"
-label = "Noise"
+label = "噪声强度"
 min = 0
 max = 100
 default = 30

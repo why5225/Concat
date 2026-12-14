@@ -2,18 +2,18 @@ format = 2
 
 [effect]
 id = "concat.halation"
-name = "Halation"
+name = "胶片晕光"
 version = 3
 kind = "effect"
-category = "Film"
+category = "胶片"
 order = 150
 intensity = "amount"
 aliases = ["halation"]
-description = "The red-orange halo film lays around its blown highlights, where light passes through the emulsion, scatters off the backing and comes back."
+description = "在过曝高光周围形成红橙色光晕，模拟光线穿过胶片乳剂、经片基散射后再次返回所产生的效果。"
 
 [[param]]
 key = "threshold"
-label = "Threshold"
+label = "高光阈值"
 min = 20
 max = 95
 default = 55
@@ -22,7 +22,7 @@ unit = "%"
 
 [[param]]
 key = "radius"
-label = "Radius"
+label = "光晕半径"
 min = 4
 max = 60
 default = 22
@@ -31,7 +31,7 @@ unit = "%"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 min = 0
 max = 100
 default = 45
@@ -40,7 +40,7 @@ unit = "%"
 
 [[param]]
 key = "tint"
-label = "Tint"
+label = "色彩倾向"
 min = -100
 max = 100
 default = 0

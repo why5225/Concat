@@ -1,16 +1,16 @@
 [effect]
 id = "concat.robot"
-name = "Robot"
+name = "机器人音效"
 kind = "audio"
-category = "Voice"
+category = "人声"
 order = 13
 intensity = "depth"
 aliases = ["robot"]
-description = "A metallic, modulated voice."
+description = "将人声处理为带有金属质感和调制效果的机器人声音。"
 
 [[param]]
 key = "depth"
-label = "Depth"
+label = "效果深度"
 min = 1
 max = 10
 default = 5

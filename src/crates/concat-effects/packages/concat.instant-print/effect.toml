@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.instant-print"
-name = "Instant Print"
+name = "拍立得"
 kind = "filter"
-category = "Retro"
+category = "复古"
 order = 41
 intensity = "fade"
-description = "The instant print: a cream matte, warm highlights, cyan creeping into the shadows, a little softness in the corners."
+description = "模拟即时成像照片：加入奶油色哑光质感、温暖高光、渗入阴影的青色，并让画面边缘略微柔化。"
 
 [[param]]
 key = "fade"
-label = "Fade"
+label = "褪色"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "暖色程度"
 min = 0
 max = 100
 default = 50

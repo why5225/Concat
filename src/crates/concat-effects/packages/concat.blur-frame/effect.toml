@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.blur-frame"
-name = "Blur Frame"
+name = "模糊画框"
 kind = "effect"
-category = "Blur"
+category = "模糊"
 shelves = ["Featured"]
 order = 10
 intensity = "blur"
-description = "The picture shrunk in the middle of the frame over a blurred, enlarged copy of itself, with a soft shadow round its edge."
+description = "画面缩小居中，背后是放大并模糊的自身副本，边缘带柔和阴影。"
 
 [[param]]
 key = "size"
-label = "Picture Size"
+label = "画面大小"
 unit = "%"
 min = 40
 max = 95
@@ -24,7 +24,7 @@ default = 78
 
 [[param]]
 key = "blur"
-label = "Blur"
+label = "模糊"
 unit = "%"
 min = 0
 max = 100
@@ -33,7 +33,7 @@ default = 60
 
 [[param]]
 key = "shade"
-label = "Darken Background"
+label = "压暗背景"
 unit = "%"
 min = 0
 max = 100

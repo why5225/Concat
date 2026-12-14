@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.light-leak-flash"
-name = "Light Leak Flash"
+name = "漏光闪白"
 kind = "transition"
-category = "Light"
+category = "光效"
 order = 16
-description = "Organic overexposed film burn flash bridging the cut."
+description = "以自然有机的胶片过曝闪光连接两个镜头，呈现胶片灼烧般的切换效果。"
 
 [[param]]
 key = "strength"
-label = "Strength"
+label = "强度"
 min = 0
 max = 100
 default = 80

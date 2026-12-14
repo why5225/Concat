@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.prism-shake"
-name = "Prism Shake"
+name = "棱镜抖动"
 kind = "effect"
-category = "Shake"
+category = "抖动"
 order = 7
 intensity = "amount"
-description = "Red, green and blue each shake on their own, so every edge fringes with colour as the frame trembles."
+description = "红、绿、蓝三个颜色通道分别抖动，使画面边缘产生彩色分离效果，并伴随整体震颤。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -20,7 +20,7 @@ default = 50
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "%"
 min = 0
 max = 100
@@ -29,7 +29,7 @@ default = 50
 
 [[param]]
 key = "split"
-label = "Split"
+label = "色彩分离"
 unit = "%"
 min = 0
 max = 100

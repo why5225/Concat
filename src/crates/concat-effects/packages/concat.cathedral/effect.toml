@@ -1,16 +1,16 @@
 [effect]
 id = "concat.cathedral"
-name = "Cathedral"
+name = "大教堂混响"
 kind = "audio"
-category = "Space"
+category = "空间"
 order = 34
 intensity = "size"
 aliases = ["cathedral"]
-description = "Stone and height: reflections that take a while to arrive."
+description = "营造石质建筑般开阔而高耸的空间感，带来延迟较长的反射声。"
 
 [[param]]
 key = "size"
-label = "Size"
+label = "空间大小"
 min = 0
 max = 100
 default = 55

@@ -1,16 +1,16 @@
 [effect]
 id = "concat.deep"
-name = "Deep"
+name = "低沉饱满"
 kind = "audio"
-category = "Voice"
+category = "人声"
 order = 11
 intensity = "pitch"
 aliases = ["deep"]
-description = "Lower and fuller."
+description = "让声音更低沉、更浑厚。"
 
 [[param]]
 key = "pitch"
-label = "Pitch"
+label = "音高"
 min = -8
 max = -1
 default = -3
@@ -19,7 +19,7 @@ unit = "st"
 
 [[param]]
 key = "body"
-label = "Body"
+label = "厚度增益"
 min = 0
 max = 8
 default = 3

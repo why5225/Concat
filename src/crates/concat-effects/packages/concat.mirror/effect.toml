@@ -5,18 +5,18 @@ format = 2
 
 [effect]
 id = "concat.mirror"
-name = "Mirror"
+name = "镜像"
 kind = "effect"
-category = "Split & Mirror"
+category = "分屏镜像"
 order = 2
-description = "One half of the picture reflected onto the other, or one quarter into all four corners."
+description = "画面一半反射到另一半，或四分之一反射到四个角。"
 
 [[param]]
 key = "mode"
-label = "Mirror"
+label = "镜像方式"
 type = "enum"
 values = [0, 1, 2, 3, 4]
-labels = ["Left onto Right", "Right onto Left", "Top onto Bottom", "Bottom onto Top", "Four Ways"]
+labels = ["左映右", "右映左", "上映下", "下映上", "四向镜像"]
 default = 0
 min = 0
 max = 4

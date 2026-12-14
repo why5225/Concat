@@ -5,16 +5,16 @@ format = 2
 
 [effect]
 id = "concat.crt"
-name = "CRT"
+name = "CRT显像管"
 kind = "effect"
-category = "Retro"
+category = "复古"
 order = 3
 intensity = "lines"
-description = "The picture on an old tube television: a curved glass screen, glowing lines of light over a fine pattern of red, green and blue, darker corners and a faint flicker."
+description = "老式显像管电视的画面：弧形玻璃屏幕、发光线条覆盖在细密的红绿蓝点阵上，四角变暗，并有轻微闪烁。"
 
 [[param]]
 key = "curve"
-label = "Curve"
+label = "弧度"
 unit = "%"
 min = 0
 max = 100
@@ -23,7 +23,7 @@ default = 40
 
 [[param]]
 key = "lines"
-label = "Lines"
+label = "扫描线"
 unit = "%"
 min = 0
 max = 100
@@ -32,7 +32,7 @@ default = 70
 
 [[param]]
 key = "mask"
-label = "Mask"
+label = "荫罩"
 unit = "%"
 min = 0
 max = 100
@@ -41,7 +41,7 @@ default = 45
 
 [[param]]
 key = "glow"
-label = "Glow"
+label = "辉光"
 unit = "%"
 min = 0
 max = 100
@@ -50,7 +50,7 @@ default = 40
 
 [[param]]
 key = "flicker"
-label = "Flicker"
+label = "闪烁"
 unit = "%"
 min = 0
 max = 100
@@ -75,3 +75,4 @@ shrink = ["8", "8"]
 # it to draw (see effect.wgsl): the glass shows the tube instead.
 [card]
 params = { curve = 65 }
+

@@ -5,26 +5,26 @@ format = 2
 
 [effect]
 id = "concat.flash-transition"
-name = "Flash"
+name = "闪光转场"
 kind = "transition"
-category = "Light"
+category = "光效"
 shelves = ["Featured", "Basic"]
 order = 1
-description = "A quick burst of light hides the cut: the last shot blows out and the next one comes out of the glare."
+description = "一道快速闪光掩盖剪辑点：上一镜头过曝，下一镜头从眩光中显现。"
 
 [[param]]
 key = "colour"
-label = "Colour"
+label = "颜色"
 type = "enum"
 values = [0, 1, 2]
-labels = ["White", "Warm", "Cool"]
+labels = ["白色", "暖色", "冷色"]
 default = 0
 min = 0
 max = 2
 
 [[param]]
 key = "strength"
-label = "Brightness"
+label = "亮度"
 unit = "%"
 min = 20
 max = 100

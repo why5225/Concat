@@ -1,16 +1,16 @@
 [effect]
 id = "concat.whisper"
-name = "Whisper"
+name = "气声人声"
 kind = "audio"
-category = "Voice"
+category = "人声"
 order = 16
 intensity = "air"
 aliases = ["breathy", "intimate"]
-description = "Airy, breathy tone with attenuated low end and enhanced presence."
+description = "营造轻柔、带有气息感的人声音色，削弱低频并增强人声临场感。"
 
 [[param]]
 key = "air"
-label = "Air"
+label = "空气感"
 min = 1
 max = 10
 default = 5

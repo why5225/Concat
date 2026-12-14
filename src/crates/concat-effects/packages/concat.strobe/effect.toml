@@ -5,16 +5,16 @@ format = 2
 
 [effect]
 id = "concat.strobe"
-name = "Strobe"
+name = "频闪"
 kind = "effect"
-category = "Flash"
+category = "光效"
 order = 2
 intensity = "amount"
-description = "Flashes of light over and over at a steady speed, like a club light."
+description = "灯光以稳定速度反复闪烁，像夜店频闪灯。"
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "/s"
 min = 1
 max = 20
@@ -23,7 +23,7 @@ default = 6
 
 [[param]]
 key = "amount"
-label = "Brightness"
+label = "亮度"
 unit = "%"
 min = 0
 max = 100
@@ -32,7 +32,7 @@ default = 90
 
 [[param]]
 key = "colour"
-label = "Colour"
+label = "颜色"
 type = "color"
 min = 0
 max = 4294967295
@@ -43,3 +43,4 @@ entry = "effect.wgsl"
 
 [card]
 moment = 0.02
+

@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.retro-70s"
-name = "Retro 70s"
+name = "七十年代复古"
 kind = "filter"
-category = "Film"
+category = "胶片"
 order = 63
-description = "A heavy warm fade with a yellowed, sun-bleached cast."
+description = "浓郁的暖色褪色效果，带有泛黄、日晒褪色般的色彩倾向。"
 
 [wgsl]
 entry = "effect.wgsl"

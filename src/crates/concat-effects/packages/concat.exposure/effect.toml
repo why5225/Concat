@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.exposure"
-name = "Exposure"
+name = "曝光"
 kind = "effect"
-category = "Color"
+category = "色彩"
 order = 10
 intensity = "stops"
-description = "Brighter or darker by stops of light, as the lens would make it, highlights kept."
+description = "以曝光档位调整画面明暗，模拟镜头曝光变化，同时保留高光细节。"
 
 [[param]]
 key = "stops"
-label = "Exposure"
+label = "曝光"
 min = -4
 max = 4
 default = 0

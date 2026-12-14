@@ -1,15 +1,15 @@
 [effect]
 id = "concat.enhance-voice"
-name = "Enhance Voice"
+name = "人声增强"
 kind = "audio"
-category = "Clean"
+category = "清理"
 order = 42
 intensity = "amount"
-description = "Clears the room out of a recording: rumble, hiss, sibilance and uneven level."
+description = "改善录音音质，减少低频轰鸣、嘶嘶声和齿音，并平衡音量。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "增强强度"
 min = 0
 max = 100
 default = 60

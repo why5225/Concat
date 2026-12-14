@@ -5,15 +5,15 @@ format = 2
 
 [effect]
 id = "concat.ripple"
-name = "Ripple"
+name = "水波涟漪"
 kind = "transition"
-category = "Distort"
+category = "扭曲"
 order = 20
-description = "Rings run out from the middle as if a stone hit water, and the next shot spreads out behind them."
+description = "波纹从中心向外扩散，像石子落入水中，下一镜头在波纹后展开。"
 
 [[param]]
 key = "strength"
-label = "Strength"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -24,3 +24,4 @@ default = 60
 entry = "effect.wgsl"
 xfade = "circleopen"
 fallback = "cross-fade"
+

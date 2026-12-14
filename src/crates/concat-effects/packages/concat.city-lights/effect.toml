@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.city-lights"
-name = "City Lights"
+name = "城市霓虹"
 kind = "filter"
-category = "Stylised"
+category = "风格化"
 order = 52
 intensity = "lights"
-description = "Night city: the lights and signs made vivid and blooming, blacks kept deep and cool, faces left clean. Made for the strip."
+description = "适用于夜景城市画面：增强灯光与招牌的鲜艳度和光晕效果，同时保持黑位深邃偏冷，并让人物面部保持自然。"
 
 [[param]]
 key = "lights"
-label = "Lights"
+label = "灯光强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "depth"
-label = "Depth"
+label = "暗部深度"
 min = 0
 max = 100
 default = 40

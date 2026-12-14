@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.linen"
-name = "Linen"
+name = "亚麻暖调"
 kind = "filter"
-category = "Everyday"
+category = "日常"
 order = 18
 intensity = "matte"
-description = "Whitewash's warm twin: the same soft matte with cream in the whites and a little gold in the middle. Interiors and morning light."
+description = "与“泛白”滤镜相近的温暖版本：营造柔和哑光质感，在白色中加入奶油色，在中间调融入少许金色，适合室内场景和清晨光线。"
 
 [[param]]
 key = "matte"
-label = "Matte"
+label = "哑光强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "暖色程度"
 min = 0
 max = 100
 default = 50

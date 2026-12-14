@@ -5,16 +5,16 @@ format = 2
 
 [effect]
 id = "concat.beat-pulse"
-name = "Beat Pulse"
+name = "节拍脉冲"
 kind = "effect"
-category = "Flash"
+category = "光效"
 order = 4
 intensity = "amount"
-description = "The picture brightens on every beat of a tempo and falls back between them. Put the clip where the first beat lands."
+description = "画面随节拍每拍变亮，并在拍间回落；请把片段放在第一拍落下的位置。"
 
 [[param]]
 key = "bpm"
-label = "Tempo"
+label = "速度"
 unit = "BPM"
 min = 40
 max = 240
@@ -23,7 +23,7 @@ default = 120
 
 [[param]]
 key = "amount"
-label = "Brightness"
+label = "亮度"
 unit = "%"
 min = 0
 max = 100
@@ -32,7 +32,7 @@ default = 60
 
 [[param]]
 key = "length"
-label = "Hit Length"
+label = "击中时长"
 unit = "%"
 min = 10
 max = 100

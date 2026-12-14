@@ -2,17 +2,17 @@ format = 2
 
 [effect]
 id = "concat.neon"
-name = "Neon"
+name = "霓虹夜色"
 kind = "filter"
-category = "Stylised"
+category = "风格化"
 shelves = ["Party & Club"]
 order = 51
 intensity = "glow"
-description = "Magenta in the shadows, cyan in the highlights, hard contrast, colour turned up, and the lights themselves blooming. Night streets and signage."
+description = "在阴影中加入洋红色，在高光中加入青色，同时增强对比度、饱和度和灯光光晕，适合夜晚街道与霓虹招牌。"
 
 [[param]]
 key = "glow"
-label = "Glow"
+label = "光晕强度"
 min = 0
 max = 100
 default = 60
@@ -21,7 +21,7 @@ unit = "%"
 
 [[param]]
 key = "punch"
-label = "Punch"
+label = "色彩冲击"
 min = 0
 max = 100
 default = 50

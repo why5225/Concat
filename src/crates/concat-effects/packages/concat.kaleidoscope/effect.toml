@@ -5,16 +5,16 @@ format = 2
 
 [effect]
 id = "concat.kaleidoscope"
-name = "Kaleidoscope"
+name = "万花筒"
 kind = "effect"
-category = "Split & Mirror"
+category = "分屏镜像"
 order = 3
 intensity = "zoom"
-description = "The picture reflected round the centre into a ring of mirrored slices that can turn slowly."
+description = "画面围绕中心反射成一圈镜像切片，并可缓慢旋转。"
 
 [[param]]
 key = "pieces"
-label = "Slices"
+label = "切片数"
 type = "int"
 min = 3
 max = 16
@@ -23,7 +23,7 @@ default = 6
 
 [[param]]
 key = "spin"
-label = "Turn Speed"
+label = "旋转速度"
 unit = "%"
 min = 0
 max = 100
@@ -32,7 +32,7 @@ default = 15
 
 [[param]]
 key = "zoom"
-label = "Zoom"
+label = "缩放"
 unit = "%"
 min = 0
 max = 100

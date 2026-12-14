@@ -2,18 +2,18 @@ format = 2
 
 [effect]
 id = "concat.pixelate"
-name = "Pixelate"
+name = "像素化"
 version = 2
 kind = "effect"
-category = "Distort"
+category = "扭曲"
 order = 50
 intensity = "size"
 aliases = ["pixelate"]
-description = "Big square pixels."
+description = "将画面转换为由大块方形像素组成的效果。"
 
 [[param]]
 key = "size"
-label = "Size"
+label = "像素大小"
 type = "int"
 min = 2
 max = 64

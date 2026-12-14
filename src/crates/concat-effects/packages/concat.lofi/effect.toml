@@ -1,15 +1,15 @@
 [effect]
 id = "concat.lofi"
-name = "Lo-fi"
+name = "低保真音效"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 25
 intensity = "bits"
-description = "A small old speaker: no top end, and a grain to the sound."
+description = "模拟老式小音箱的声音：削弱高频，并加入粗粝的颗粒感。"
 
 [[param]]
 key = "bits"
-label = "Bits"
+label = "位深"
 min = 4
 max = 12
 default = 8

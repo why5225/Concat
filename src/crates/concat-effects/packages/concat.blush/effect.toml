@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.blush"
-name = "Blush"
+name = "蜜桃柔肤"
 kind = "filter"
-category = "Portrait"
+category = "人像"
 order = 20
 intensity = "glow"
-description = "Skin warmed toward peach and softened, shadows lifted so lines ease, contrast low. Portraits and talking heads; it is meant to run at half strength."
+description = "让肤色呈现温暖的蜜桃色调，并柔化画面、提亮阴影以减淡面部线条，同时降低对比度。适合人像和口播画面，建议以半强度使用。"
 
 [[param]]
 key = "glow"
-label = "Glow"
+label = "柔光"
 min = 0
 max = 100
 default = 50
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "softness"
-label = "Softness"
+label = "柔化"
 min = 0
 max = 100
 default = 40

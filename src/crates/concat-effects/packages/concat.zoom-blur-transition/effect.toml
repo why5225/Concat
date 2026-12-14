@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.zoom-blur-transition"
-name = "Zoom Blur"
+name = "变焦模糊转场"
 kind = "transition"
-category = "Zoom"
+category = "缩放"
 order = 15
-description = "The camera lunges into the last shot in a rush of streaks, and the next one rushes back out to meet it."
+description = "摄影机带着放射状拖影猛然推近上一个镜头，随后下一个镜头从变焦运动中迅速展开。"
 
 [[param]]
 key = "strength"
-label = "Strength"
+label = "强度"
 unit = "%"
 min = 0
 max = 100

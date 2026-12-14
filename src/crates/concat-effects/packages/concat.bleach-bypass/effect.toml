@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.bleach-bypass"
-name = "Bleach Bypass"
+name = "漂白旁路"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 51
-description = "The silver-retention film process: colour washed out, contrast pushed hard."
+description = "模拟胶片漂白旁路工艺：降低色彩饱和度，并显著增强画面对比度。"
 
 [wgsl]
 entry = "effect.wgsl"

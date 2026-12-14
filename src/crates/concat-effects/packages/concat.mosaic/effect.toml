@@ -5,15 +5,15 @@ format = 2
 
 [effect]
 id = "concat.mosaic"
-name = "Mosaic"
+name = "方块马赛克"
 kind = "transition"
-category = "Dissolve"
+category = "溶解"
 order = 20
-description = "The last shot breaks into growing squares that turn over one by one to the next, then sharpen back into a picture."
+description = "上一镜头碎裂成不断变大的方块，逐块翻转切换到下一镜头，再重新清晰。"
 
 [[param]]
 key = "size"
-label = "Tile Size"
+label = "方块大小"
 unit = "%"
 min = 2
 max = 20

@@ -5,16 +5,16 @@ format = 2
 
 [effect]
 id = "concat.zoom-pulse"
-name = "Zoom Pulse"
+name = "缩放脉冲"
 kind = "effect"
-category = "Shake"
+category = "抖动"
 order = 6
 intensity = "amount"
-description = "The picture punches in on every beat of a tempo and eases back out, streaked by the speed of the zoom."
+description = "画面随节拍向前猛冲再缓缓冲回，并因缩放速度产生拖影。"
 
 [[param]]
 key = "bpm"
-label = "Tempo"
+label = "速度"
 unit = "BPM"
 min = 40
 max = 240
@@ -23,7 +23,7 @@ default = 120
 
 [[param]]
 key = "amount"
-label = "Zoom"
+label = "缩放幅度"
 unit = "%"
 min = 0
 max = 100
@@ -32,7 +32,7 @@ default = 45
 
 [[param]]
 key = "blur"
-label = "Motion Blur"
+label = "动态模糊"
 unit = "%"
 min = 0
 max = 100
@@ -44,3 +44,4 @@ entry = "effect.wgsl"
 
 [card]
 moment = 0.03
+

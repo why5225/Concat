@@ -1,16 +1,16 @@
 [effect]
 id = "concat.underwater"
-name = "Underwater"
+name = "水下音效"
 kind = "audio"
-category = "Space"
+category = "空间"
 order = 34
 intensity = "depth"
 aliases = ["submerged"]
-description = "Submerged beneath the surface with heavy low-pass filtering."
+description = "模拟声音沉入水面之下的效果，通过强烈的低通滤波削弱高频。"
 
 [[param]]
 key = "depth"
-label = "Depth"
+label = "水下深度"
 min = 1
 max = 10
 default = 5

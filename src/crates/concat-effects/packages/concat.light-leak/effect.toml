@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.light-leak"
-name = "Light Leak"
+name = "漏光"
 kind = "effect"
-category = "Light"
+category = "光效"
 shelves = ["Film"]
 order = 11
 intensity = "amount"
-description = "Warm light spilling in at the edges of the frame, drifting and swelling slowly as on film that let the light in."
+description = "暖色光从画面边缘渗入，缓慢漂移、增强，像漏光的胶片。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 60
 
 [[param]]
 key = "speed"
-label = "Speed"
+label = "速度"
 unit = "%"
 min = 0
 max = 100
@@ -33,10 +33,10 @@ default = 30
 
 [[param]]
 key = "colour"
-label = "Colour"
+label = "颜色"
 type = "enum"
 values = [0, 1, 2, 3]
-labels = ["Amber", "Rose", "Gold", "Teal"]
+labels = ["琥珀", "玫瑰", "金色", "青蓝"]
 default = 0
 min = 0
 max = 3

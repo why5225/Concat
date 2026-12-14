@@ -5,18 +5,18 @@ format = 2
 
 [effect]
 id = "concat.doors"
-name = "Doors"
+name = "双开门"
 kind = "transition"
-category = "Slide"
+category = "滑动"
 order = 20
-description = "The last shot splits down the middle and both halves slide away, opening onto the next one - or the next shot closes in from both sides."
+description = "上一个镜头从中间裂开，两半向两侧滑开，露出下一个镜头；也可让下一个镜头从两侧合拢进入。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 values = [0, 1, 2, 3]
-labels = ["Open Sideways", "Open Up and Down", "Close Sideways", "Close Up and Down"]
+labels = ["向两侧打开", "上下打开", "两侧合拢", "上下合拢"]
 default = 0
 min = 0
 max = 3

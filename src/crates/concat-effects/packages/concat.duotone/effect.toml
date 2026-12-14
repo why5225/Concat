@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.duotone"
-name = "Duotone"
+name = "双色调"
 kind = "effect"
-category = "Stylize"
+category = "风格化"
 shelves = ["Color"]
 order = 30
 intensity = "amount"
-description = "The picture printed in two colours: one for the shadows and one for the highlights, blended through the tones between."
+description = "画面以两种颜色印刷：暗部一种、亮部一种，中间色调平滑过渡。"
 
 [[param]]
 key = "shadows"
-label = "Shadows"
+label = "暗部颜色"
 type = "color"
 min = 0
 max = 4294967295
@@ -23,7 +23,7 @@ default = 706436863
 
 [[param]]
 key = "highlights"
-label = "Highlights"
+label = "亮部颜色"
 type = "color"
 min = 0
 max = 4294967295
@@ -31,7 +31,7 @@ default = 4289948671
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 unit = "%"
 min = 0
 max = 100

@@ -5,17 +5,17 @@ format = 2
 
 [effect]
 id = "concat.flash"
-name = "Flash"
+name = "闪光"
 kind = "effect"
-category = "Flash"
+category = "光效"
 shelves = ["Featured", "Light"]
 order = 1
 intensity = "amount"
-description = "One burst of light when the clip or layer starts, fading back to the picture. Drop it on the beat."
+description = "片段或图层开始时迸发一次亮光，随后淡出恢复；可放在节拍点上。"
 
 [[param]]
 key = "amount"
-label = "Brightness"
+label = "亮度"
 unit = "%"
 min = 0
 max = 100
@@ -24,7 +24,7 @@ default = 85
 
 [[param]]
 key = "length"
-label = "Length"
+label = "时长"
 unit = "s"
 min = 0.05
 max = 2
@@ -33,7 +33,7 @@ default = 0.4
 
 [[param]]
 key = "colour"
-label = "Colour"
+label = "颜色"
 type = "color"
 min = 0
 max = 4294967295

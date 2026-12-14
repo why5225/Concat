@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.noir"
-name = "Noir"
+name = "黑色电影"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 50
-description = "Desaturated and heavy, with a cold cast into the shadows and the corners dimmed."
+description = "降低饱和度并强化厚重影调，在阴影中加入冷色，同时压暗画面边缘，营造冷峻的黑色电影氛围。"
 
 [wgsl]
 entry = "effect.wgsl"
