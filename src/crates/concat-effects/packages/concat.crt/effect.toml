@@ -5,7 +5,7 @@ format = 2
 
 [effect]
 id = "concat.crt"
-name = "CRT显像管"
+name = "老式显像管"
 kind = "effect"
 category = "复古"
 order = 3

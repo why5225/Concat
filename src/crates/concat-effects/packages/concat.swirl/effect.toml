@@ -6,7 +6,7 @@ name = "漩涡转场"
 kind = "transition"
 category = "旋转"
 order = 7
-shelves = ["Distortion & Glitch"]
+shelves = ["失真与故障"]
 description = "两个镜头围绕画面中心像水流般旋转扭曲，下一个镜头从漩涡中逐渐展开。"
 
 [[param]]

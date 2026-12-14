@@ -8,7 +8,7 @@ id = "concat.flash-transition"
 name = "闪光转场"
 kind = "transition"
 category = "光效"
-shelves = ["Featured", "Basic"]
+shelves = ["精选", "基础"]
 order = 1
 description = "一道快速闪光掩盖剪辑点：上一镜头过曝，下一镜头从眩光中显现。"
 

@@ -7,7 +7,7 @@ kind = "filter"
 category = "电影感"
 order = 34
 intensity = "grain"
-description = "采用具有真实 Toe 和 Shoulder 曲线的胶片影调，在灯光周围加入温暖的晕光，并叠加动态颗粒，还原电影胶片而非普通滤镜的质感。"
+description = "采用具有真实的趾部与肩部曲线的胶片影调，在灯光周围加入温暖的晕光，并叠加动态颗粒，还原电影胶片而非普通滤镜的质感。"
 
 [[param]]
 key = "grain"

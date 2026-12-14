@@ -7,7 +7,7 @@ kind = "effect"
 category = "抠像"
 order = 60
 intensity = "strength"
-description = "移除黑色背景，同时保留火焰、火花、烟雾、漏光或黑底 Logo 的发光部分，使其成为透明光效叠加在下方画面上；导出时也可保留透明通道，避免出现暗色边缘。"
+description = "移除黑色背景，同时保留火焰、火花、烟雾、漏光或黑底标识的发光部分，使其成为透明光效叠加在下方画面上；导出时也可保留透明通道，避免出现暗色边缘。"
 
 # The level of the picture taken for black, so a lifted black, grain and a
 # compressed stream's noise go with it.

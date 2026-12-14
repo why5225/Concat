@@ -10,25 +10,25 @@ description = "通过自定义曲线调整画面色阶：先调整仅影响亮�
 
 [[param]]
 key = "luma"
-group = "Curves"
+group = "曲线"
 label = "明度"
 type = "curve"
 
 [[param]]
 key = "red"
-group = "Curves"
+group = "曲线"
 label = "红色"
 type = "curve"
 
 [[param]]
 key = "green"
-group = "Curves"
+group = "曲线"
 label = "绿色"
 type = "curve"
 
 [[param]]
 key = "blue"
-group = "Curves"
+group = "曲线"
 label = "蓝色"
 type = "curve"
 

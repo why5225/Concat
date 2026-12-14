@@ -10,7 +10,7 @@ description = "分别调整阴影、中间调和高光的色相与明暗，实�
 
 [[param]]
 key = "lift"
-group = "Wheels"
+group = "色轮"
 label = "阴影"
 type = "wheel"
 min = -1
@@ -21,7 +21,7 @@ animate = true
 
 [[param]]
 key = "gamma"
-group = "Wheels"
+group = "色轮"
 label = "中间调"
 type = "wheel"
 min = -1
@@ -32,7 +32,7 @@ animate = true
 
 [[param]]
 key = "gain"
-group = "Wheels"
+group = "色轮"
 label = "高光"
 type = "wheel"
 min = -1

@@ -7,7 +7,7 @@ kind = "filter"
 category = "复古"
 order = 44
 intensity = "bleed"
-description = "模拟 VHS 录像带质感：色彩横向溢出、扫描线、画面柔化、磁带噪声和过高饱和度，并加入磁头磨损造成的轻微垂直拖影。"
+description = "模拟老式录像带质感：色彩横向溢出、扫描线、画面柔化、磁带噪声和过高饱和度，并加入磁头磨损造成的轻微垂直拖影。"
 
 [[param]]
 key = "bleed"
