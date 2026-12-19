@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.landscape-pop"
-name = "Vivid Landscape"
+name = "鲜艳风景"
 kind = "filter"
-category = "Scenery"
+category = "风景"
 order = 57
-description = "Greens and blues pushed richer, the punch a travel shot wants."
+description = "增强绿色与蓝色的浓郁程度，让旅行风景画面更鲜明、更有冲击力。"
 
 [wgsl]
 entry = "effect.wgsl"

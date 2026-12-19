@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.push"
-name = "Push"
+name = "推入转场"
 kind = "transition"
-category = "Slide"
+category = "滑动"
 order = 5
-description = "The incoming shot pushes the outgoing one off the frame."
+description = "下一个镜头将上一个镜头推出画面，两个镜头同步移动，并在速度最快时加入运动模糊拖影。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 min = 0
 max = 3

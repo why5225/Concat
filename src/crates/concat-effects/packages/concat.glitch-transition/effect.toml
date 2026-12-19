@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.glitch-transition"
-name = "Glitch"
+name = "故障闪切"
 kind = "transition"
-category = "Glitch"
+category = "故障"
 order = 8
-description = "Digital tearing and channel splitting rip through the cut."
+description = "画面分裂成撕裂的条带，横向跳动并在两个镜头之间闪烁，直到下一个镜头稳定显示。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "故障强度"
 min = 0
 max = 100
 default = 70

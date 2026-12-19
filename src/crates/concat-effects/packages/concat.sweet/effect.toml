@@ -1,16 +1,16 @@
 [effect]
 id = "concat.sweet"
-name = "Sweet"
+name = "甜美人声"
 kind = "audio"
-category = "Voice"
+category = "人声"
 order = 10
 intensity = "amount"
 aliases = ["sweet"]
-description = "A brighter, lighter, closer voice. Pitch at 0 follows the amount."
+description = "让人声更加明亮、轻柔、贴近。音高设为 0 时，会根据强度自动调整。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "效果强度"
 min = 0
 max = 100
 default = 65
@@ -19,7 +19,7 @@ unit = "%"
 
 [[param]]
 key = "pitch"
-label = "Pitch"
+label = "音高"
 min = 0
 max = 8
 default = 0

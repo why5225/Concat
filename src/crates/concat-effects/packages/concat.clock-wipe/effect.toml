@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.clock-wipe"
-name = "Clock Wipe"
+name = "时钟擦除"
 kind = "transition"
-category = "Wipe"
+category = "擦除"
 order = 15
-description = "A hand sweeps around the centre, revealing the incoming shot as it turns."
+description = "从画面顶部的十二点方向开始，像时钟指针一样扫过整个画面，并在扫过后显露下一段镜头。"
 
 [transition]
 entry = "effect.wgsl"

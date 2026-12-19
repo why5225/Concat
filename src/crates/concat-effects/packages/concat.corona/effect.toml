@@ -2,18 +2,18 @@ format = 2
 
 [effect]
 id = "concat.corona"
-name = "Corona"
+name = "冷色光冠"
 version = 1
 kind = "effect"
-category = "Film"
+category = "胶片"
 order = 151
 intensity = "amount"
 aliases = ["corona"]
-description = "A cool blue-white corona gathered off the picture's blown highlights by a golden-angle spiral blur - built from nothing, not a port of the stock halation."
+description = "通过黄金角螺旋模糊，从过曝高光中提取冷蓝白色光冠效果。该效果从零独立构建，并非移植自内置胶片晕光效果。"
 
 [[param]]
 key = "threshold"
-label = "Threshold"
+label = "高光阈值"
 min = 20
 max = 95
 default = 60
@@ -22,7 +22,7 @@ unit = "%"
 
 [[param]]
 key = "radius"
-label = "Radius"
+label = "扩散半径"
 min = 4
 max = 60
 default = 18
@@ -31,7 +31,7 @@ unit = "%"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 min = 0
 max = 100
 default = 55
@@ -40,7 +40,7 @@ unit = "%"
 
 [[param]]
 key = "cool"
-label = "Coolness"
+label = "冷色程度"
 min = 0
 max = 100
 default = 70

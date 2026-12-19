@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.matcha"
-name = "Matcha"
+name = "抹茶"
 kind = "filter"
-category = "Stylised"
+category = "风格化"
 order = 53
 intensity = "amount"
-description = "Soft green through the midtones and whites, colour muted, a light matte. The trend look, gentle enough for a face."
+description = "抹茶绿的柔雾低饱和，安静克制。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "强度"
 min = 0
 max = 100
 default = 60

@@ -2,17 +2,17 @@ format = 2
 
 [effect]
 id = "concat.halftone"
-name = "Halftone"
+name = "半色调网点"
 version = 2
 kind = "effect"
-category = "Retro"
+category = "复古"
 order = 76
 intensity = "size"
-description = "The picture reduced to a grid of black and white dots."
+description = "将画面转换为由黑白圆点组成的网格图案。"
 
 [[param]]
 key = "size"
-label = "Dot size"
+label = "网点大小"
 type = "int"
 min = 4
 max = 40

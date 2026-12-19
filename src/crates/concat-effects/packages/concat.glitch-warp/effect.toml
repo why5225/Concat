@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.glitch-warp"
-name = "Glitch Warp"
+name = "故障扭曲"
 kind = "transition"
-category = "Glitch"
+category = "故障"
 order = 17
-description = "Chromatic slice tear and digital pixel displacement transition."
+description = "通过彩色切片撕裂和数字像素位移实现故障风格转场。"
 
 [[param]]
 key = "amount"
-label = "Amount"
+label = "故障强度"
 min = 0
 max = 100
 default = 75

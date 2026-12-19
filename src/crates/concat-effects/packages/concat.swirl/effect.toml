@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.swirl"
-name = "Swirl"
+name = "漩涡转场"
 kind = "transition"
-category = "Spin"
-shelves = ["Distortion & Glitch"]
+category = "旋转"
+shelves = ["扭曲与故障"]
 order = 7
-description = "The cut twists both pictures around its centre and untwists into the next shot."
+description = "两个镜头围绕画面中心像水流般旋转扭曲，下一个镜头从漩涡中逐渐展开。"
 
 [[param]]
 key = "twist"
-label = "Twist"
+label = "扭曲强度"
 min = 0
 max = 100
 default = 70

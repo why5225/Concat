@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.mono"
-name = "Mono"
+name = "单色滤镜"
 kind = "filter"
-category = "Retro"
+category = "复古"
 order = 43
 intensity = "contrast"
-description = "Black and white through a coloured filter: red darkens skies and lightens skin, green does the reverse. A little grain if you want it."
+description = "通过彩色滤镜呈现黑白效果：红色滤镜会压暗天空并提亮肤色，绿色滤镜则相反。还可按需加入少量颗粒。"
 
 [[param]]
 key = "colour"
-label = "Colour filter"
+label = "滤镜颜色"
 min = -100
 max = 100
 default = 40
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "contrast"
-label = "Contrast"
+label = "对比度"
 min = 0
 max = 100
 default = 40
@@ -29,7 +29,7 @@ unit = "%"
 
 [[param]]
 key = "grain"
-label = "Grain"
+label = "颗粒"
 min = 0
 max = 100
 default = 0

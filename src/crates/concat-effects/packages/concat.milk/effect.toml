@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.milk"
-name = "Milk"
+name = "奶白"
 kind = "filter"
-category = "Everyday"
+category = "日常"
 order = 17
 intensity = "matte"
-description = "Bright and matte: whites soft and cool, blacks lifted well off the floor, colour quiet. The clean minimal look of a white room."
+description = "奶白柔雾，弱化对比的婴儿肌质感。"
 
 [[param]]
 key = "matte"
-label = "Matte"
+label = "柔化"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "cool"
-label = "Cool"
+label = "冷度"
 min = 0
 max = 100
 default = 40

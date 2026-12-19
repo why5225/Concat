@@ -1,16 +1,16 @@
 [effect]
 id = "concat.vinyl"
-name = "Vinyl"
+name = "黑胶唱片音效"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 24
 intensity = "warmth"
 aliases = ["record", "gramophone"]
-description = "Warm, vintage turntable character with band-limited sound."
+description = "模拟温暖的复古黑胶唱机音色，并限制音频频段，呈现老式唱片的听感。"
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "温暖程度"
 min = 0
 max = 10
 default = 5

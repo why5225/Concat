@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.rosy"
-name = "Rosy"
+name = "玫瑰柔粉"
 kind = "filter"
-category = "Portrait"
+category = "人像"
 order = 56
-description = "A soft pink lift into the highlights, flattering and warm."
+description = "在高光中加入柔和的粉色提亮效果，让肤色更显柔和、温暖。"
 
 [wgsl]
 entry = "effect.wgsl"

@@ -2,34 +2,34 @@ format = 2
 
 [effect]
 id = "concat.curves"
-name = "Curves"
+name = "曲线调色"
 kind = "effect"
-category = "Color"
+category = "色彩"
 order = 15
-description = "The picture's levels bent along curves you draw: luma for brightness alone, then red, green and blue."
+description = "通过自定义曲线调整画面色阶：先调整仅影响亮度的明度曲线，再分别调整红、绿、蓝通道。"
 
 [[param]]
 key = "luma"
-group = "Curves"
-label = "Luma"
+group = "曲线"
+label = "明度"
 type = "curve"
 
 [[param]]
 key = "red"
-group = "Curves"
-label = "Red"
+group = "曲线"
+label = "红色"
 type = "curve"
 
 [[param]]
 key = "green"
-group = "Curves"
-label = "Green"
+group = "曲线"
+label = "绿色"
 type = "curve"
 
 [[param]]
 key = "blue"
-group = "Curves"
-label = "Blue"
+group = "曲线"
+label = "蓝色"
 type = "curve"
 
 [wgsl]

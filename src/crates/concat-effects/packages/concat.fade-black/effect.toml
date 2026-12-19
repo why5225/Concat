@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.fade-black"
-name = "Fade to Black"
+name = "淡出至黑"
 kind = "transition"
-category = "Basic"
+category = "基础"
 order = 1
-description = "The outgoing shot fades down to black, then the incoming one fades up out of it."
+description = "前一个镜头逐渐淡出至黑屏，随后下一个镜头从黑屏中逐渐显现。"
 
 [transition]
 entry = "effect.wgsl"

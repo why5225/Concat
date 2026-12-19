@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.iris"
-name = "Iris"
+name = "圆形开幕"
 kind = "transition"
-category = "Wipe"
+category = "擦除"
 order = 11
-description = "A circle opens from the centre to reveal the incoming shot."
+description = "圆形开口从画面中心逐渐扩大，直到下一个镜头铺满整个画面。"
 
 [[param]]
 key = "softness"
-label = "Softness"
+label = "边缘柔化"
 min = 0
 max = 100
 default = 15

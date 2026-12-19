@@ -1,16 +1,16 @@
 [effect]
 id = "concat.room"
-name = "Room"
+name = "房间混响"
 kind = "audio"
-category = "Space"
+category = "空间"
 order = 31
 intensity = "size"
 aliases = ["room"]
-description = "The early reflections of a room."
+description = "模拟房间内声音到达墙面后产生的早期反射。"
 
 [[param]]
 key = "size"
-label = "Size"
+label = "空间大小"
 min = 0
 max = 100
 default = 40

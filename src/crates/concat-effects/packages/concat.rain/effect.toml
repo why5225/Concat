@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.rain"
-name = "Rain"
+name = "雨天"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 38
 intensity = "haze"
-description = "Cool, hazy and drained, with the wet reflections lifted and blooming. Street-level walks at the end of the day."
+description = "阴雨天的灰蓝与湿润反光。"
 
 [[param]]
 key = "haze"
-label = "Haze"
+label = "雾感"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "chill"
-label = "Chill"
+label = "冷度"
 min = 0
 max = 100
 default = 50

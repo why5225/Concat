@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.moody"
-name = "Moody"
+name = "情绪电影感"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 31
 intensity = "depth"
-description = "Blacks crushed by a film toe, colour drained, bronze through the middle, cool in the shadows, the corners closing in."
+description = "通过胶片曲线压深黑位、降低饱和度，在中间调加入青铜色，在阴影中融入冷色，并适度压暗画面边缘。"
 
 [[param]]
 key = "depth"
-label = "Depth"
+label = "暗部深度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "暖色程度"
 min = 0
 max = 100
 default = 50

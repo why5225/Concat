@@ -1,16 +1,16 @@
 [effect]
 id = "concat.chipmunk"
-name = "Chipmunk"
+name = "花栗鼠变声"
 kind = "audio"
-category = "Voice"
+category = "人声"
 order = 12
 intensity = "pitch"
 aliases = ["chipmunk"]
-description = "Higher and squeakier."
+description = "将声音调高，呈现更尖细、活泼的花栗鼠音效。"
 
 [[param]]
 key = "pitch"
-label = "Pitch"
+label = "音高"
 min = 3
 max = 12
 default = 7

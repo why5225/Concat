@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.cool-blue"
-name = "Cool Blue"
+name = "冷蓝电影感"
 kind = "filter"
-category = "Cinematic"
+category = "电影感"
 order = 32
 intensity = "chill"
-description = "Blue in the shadows and midtones, highlights and skin left neutral, contrast up. Cities at dusk."
+description = "为阴影和中间调加入蓝色，保持高光与肤色自然，并增强对比度，适合黄昏时分的城市画面。"
 
 [[param]]
 key = "chill"
-label = "Chill"
+label = "冷蓝强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "contrast"
-label = "Contrast"
+label = "对比度"
 min = 0
 max = 100
 default = 30

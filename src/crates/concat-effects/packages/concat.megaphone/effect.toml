@@ -1,16 +1,16 @@
 [effect]
 id = "concat.megaphone"
-name = "Megaphone"
+name = "扩音器"
 kind = "audio"
-category = "Voice"
+category = "人声"
 order = 15
 intensity = "drive"
 aliases = ["bullhorn", "loudspeaker"]
-description = "Harsh, mid-focused projection from a handheld megaphone."
+description = "模拟手持扩音器的刺耳音色，突出中频，让声音更有穿透力。"
 
 [[param]]
 key = "drive"
-label = "Drive"
+label = "驱动强度"
 min = 1
 max = 10
 default = 5

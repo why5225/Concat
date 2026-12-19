@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.silver"
-name = "Silver"
+name = "银盐黑白"
 kind = "filter"
-category = "Black & White"
+category = "黑白"
 order = 65
-description = "A cool, soft black and white with the shadows lifted, like a silver print."
+description = "呈现冷调、柔和的黑白影像，并适度提亮阴影，模拟银盐相纸的质感。"
 
 [wgsl]
 entry = "effect.wgsl"

@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.saturation"
-name = "Saturation"
+name = "饱和度"
 kind = "effect"
-category = "Color"
+category = "色彩"
 order = 12
 intensity = "amount"
-description = "Richer or greyer colour, about each pixel's own brightness."
+description = "根据各像素自身的亮度增强或降低色彩饱和度，让画面色彩更浓郁或更灰淡。"
 
 [[param]]
 key = "amount"
-label = "Saturation"
+label = "饱和度"
 min = -100
 max = 100
 default = 0

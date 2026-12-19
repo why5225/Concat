@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.vaporwave"
-name = "Vaporwave"
+name = "蒸汽波"
 kind = "filter"
-category = "Vibe"
+category = "氛围"
 order = 67
-description = "Magenta and cyan pushed hard, a saturated retro-synth cast."
+description = "强烈增强洋红色与青色，呈现高饱和度的复古合成器视觉风格。"
 
 [wgsl]
 entry = "effect.wgsl"

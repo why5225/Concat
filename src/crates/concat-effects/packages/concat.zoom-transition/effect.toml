@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.zoom-transition"
-name = "Zoom"
+name = "缩放转场"
 kind = "transition"
-category = "Zoom"
+category = "缩放"
 order = 3
-description = "A whip zoom out of the outgoing shot and into the incoming one."
+description = "摄影机连续推进，先进入上一个镜头，再从中推进到下一个镜头，并通过速度变化形成拖影。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 min = 0
 max = 1

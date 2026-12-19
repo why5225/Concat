@@ -1,16 +1,16 @@
 [effect]
 id = "concat.treble"
-name = "Treble"
+name = "高音增强"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 21
 intensity = "gain"
 aliases = ["treble"]
-description = "More sparkle."
+description = "提升高频，让声音更加清亮通透。"
 
 [[param]]
 key = "gain"
-label = "Gain"
+label = "增益"
 min = 0
 max = 12
 default = 4

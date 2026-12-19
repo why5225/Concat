@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.spin"
-name = "Spin"
+name = "旋转转场"
 kind = "transition"
-category = "Spin"
+category = "旋转"
 order = 6
-description = "The outgoing shot spins away as the incoming one spins into place."
+description = "画面旋转并在转动过程中逐渐模糊，下一个镜头从旋转中展开，最终平稳停下。"
 
 [[param]]
 key = "turns"
-label = "Turns"
+label = "旋转圈数"
 min = 0.5
 max = 2
 default = 1

@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.peach"
-name = "Peach"
+name = "蜜桃"
 kind = "filter"
-category = "Portrait"
+category = "人像"
 order = 20
 intensity = "glow"
-description = "Skin warmed toward peach and softened, shadows lifted so lines ease, contrast low. Portraits and talking heads; it is meant to run at half strength."
+description = "蜜桃粉的暖肤色，通透不腻。"
 
 [[param]]
 key = "glow"
-label = "Glow"
+label = "光晕"
 min = 0
 max = 100
 default = 50
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "softness"
-label = "Softness"
+label = "柔度"
 min = 0
 max = 100
 default = 40

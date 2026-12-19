@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.vivid"
-name = "Vivid"
+name = "鲜艳增强"
 kind = "filter"
-category = "Everyday"
+category = "日常"
 order = 11
 intensity = "colour"
-description = "Colour that sings and contrast that bites, with a little edge: the look that reads as a better camera. Skin is held back from the boost."
+description = "增强色彩表现力和对比度，并适度强化画面细节，呈现更出色的相机直出效果，同时避免肤色过度增强。"
 
 [[param]]
 key = "colour"
-label = "Colour"
+label = "色彩强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "punch"
-label = "Punch"
+label = "画面冲击力"
 min = 0
 max = 100
 default = 50

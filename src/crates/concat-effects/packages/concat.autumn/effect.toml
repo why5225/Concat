@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.autumn"
-name = "Autumn"
+name = "秋日"
 kind = "filter"
-category = "Scenery"
+category = "风景"
 order = 58
-description = "Greens pulled toward amber, the picture dipped in fall light."
+description = "将绿色调向琥珀色，为画面覆上一层秋日暖光。"
 
 [wgsl]
 entry = "effect.wgsl"

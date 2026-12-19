@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.ivory"
-name = "Ivory"
+name = "象牙白"
 kind = "filter"
-category = "Everyday"
+category = "日常"
 order = 18
 intensity = "matte"
-description = "Milk's warm twin: the same soft matte with cream in the whites and a little gold in the middle. Interiors and morning light."
+description = "奶油般的象牙肤色，高光干净不发黄。"
 
 [[param]]
 key = "matte"
-label = "Matte"
+label = "柔化"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "warmth"
-label = "Warmth"
+label = "暖度"
 min = 0
 max = 100
 default = 50

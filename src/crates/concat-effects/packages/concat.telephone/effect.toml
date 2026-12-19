@@ -1,16 +1,16 @@
 [effect]
 id = "concat.telephone"
-name = "Telephone"
+name = "电话音效"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 22
 intensity = "drive"
 aliases = ["telephone"]
-description = "The narrow band of a phone line."
+description = "模拟电话线路的窄频段声音。"
 
 [[param]]
 key = "drive"
-label = "Drive"
+label = "驱动强度"
 min = 0
 max = 10
 default = 3

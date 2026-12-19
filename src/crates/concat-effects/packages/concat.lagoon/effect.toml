@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.lagoon"
-name = "Lagoon"
+name = "泻湖"
 kind = "filter"
-category = "Everyday"
+category = "日常"
 order = 16
 intensity = "water"
-description = "Water and sky turned aquamarine and brightened, sand and skin left warm and clean. The beach-day look creators reach for first."
+description = "青绿偏冷的水色，适合海面与湖面。"
 
 [[param]]
 key = "water"
-label = "Water"
+label = "水色"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "brightness"
-label = "Brightness"
+label = "亮度"
 min = 0
 max = 100
 default = 40

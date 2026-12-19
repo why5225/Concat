@@ -1,16 +1,16 @@
 [effect]
 id = "concat.bright"
-name = "Bright"
+name = "高频提亮"
 kind = "audio"
-category = "Tone"
+category = "音色"
 order = 22
 intensity = "gain"
 aliases = ["bright"]
-description = "Air and presence: a lift above six kilohertz."
+description = "增强空气感和临场感：提升 6 kHz 以上的高频。"
 
 [[param]]
 key = "gain"
-label = "Gain"
+label = "增益"
 min = 0
 max = 12
 default = 5

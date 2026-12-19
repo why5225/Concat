@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.classic-chrome"
-name = "Classic Chrome"
+name = "经典铬色"
 kind = "filter"
-category = "Film"
+category = "胶片"
 order = 61
-description = "Muted highlights and deep, open shadows: the restrained look of a classic colour negative."
+description = "压低高光、加深同时保留层次的阴影，呈现经典彩色负片克制而沉稳的影调。"
 
 [wgsl]
 entry = "effect.wgsl"

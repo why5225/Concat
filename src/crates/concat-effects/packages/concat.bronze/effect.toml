@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.bronze"
-name = "Bronze"
+name = "青铜色调"
 kind = "filter"
-category = "Retro"
+category = "复古"
 order = 42
 intensity = "tone"
-description = "Sepia that keeps its contrast and its highlights, so it reads as old film rather than a brown wash."
+description = "棕褐色调，同时保留对比度和高光层次，呈现经典老电影质感，而不是简单地给画面蒙上一层棕色。"
 
 [[param]]
 key = "tone"
-label = "Tone"
+label = "色调"
 min = 0
 max = 100
 default = 80
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "contrast"
-label = "Contrast"
+label = "对比度"
 min = 0
 max = 100
 default = 30

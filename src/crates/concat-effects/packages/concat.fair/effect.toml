@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.fair"
-name = "Fair"
+name = "白皙"
 kind = "filter"
-category = "Portrait"
+category = "人像"
 order = 21
 intensity = "brighten"
-description = "Faces brightened and evened: skin lifted, reds calmed, the balance neutral, the rest of the frame left where it was."
+description = "把肤色提亮压红的柔和自然人像调。"
 
 [[param]]
 key = "brighten"
-label = "Brighten"
+label = "提亮"
 min = 0
 max = 100
 default = 50
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "even"
-label = "Even"
+label = "匀肤"
 min = 0
 max = 100
 default = 50

@@ -2,11 +2,11 @@ format = 2
 
 [effect]
 id = "concat.super-8"
-name = "Super 8"
+name = "超八毫米胶片"
 kind = "filter"
-category = "Film"
+category = "胶片"
 order = 62
-description = "Faded, warm and grainy: an old home movie run through a projector."
+description = "呈现褪色、温暖并带有颗粒感的影像，模拟老式家用电影胶片经过放映机播放的效果。"
 
 [wgsl]
 entry = "effect.wgsl"

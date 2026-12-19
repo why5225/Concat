@@ -2,16 +2,16 @@ format = 2
 
 [effect]
 id = "concat.falling-dust"
-name = "Falling Dust"
+name = "飘落尘埃"
 kind = "filter"
-category = "Retro"
+category = "复古"
 order = 46
 intensity = "dust"
-description = "A warm fade with dust drifting down through it and a light leak in one corner. The CPU shows the fade and a whisper of noise."
+description = "营造温暖褪色效果，同时加入缓缓飘落的尘埃和角落的漏光。CPU 预览会显示褪色效果和轻微噪点。"
 
 [[param]]
 key = "dust"
-label = "Dust"
+label = "尘埃强度"
 min = 0
 max = 100
 default = 60
@@ -20,7 +20,7 @@ unit = "%"
 
 [[param]]
 key = "leak"
-label = "Light leak"
+label = "漏光强度"
 min = 0
 max = 100
 default = 50

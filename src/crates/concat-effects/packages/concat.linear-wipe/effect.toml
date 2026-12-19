@@ -2,15 +2,15 @@ format = 2
 
 [effect]
 id = "concat.linear-wipe"
-name = "Linear Wipe"
+name = "直线擦除"
 kind = "transition"
-category = "Wipe"
+category = "擦除"
 order = 10
-description = "A straight edge wipes the incoming shot across the outgoing one."
+description = "一条直线横穿画面，并在经过后逐渐显露下一个镜头。"
 
 [[param]]
 key = "direction"
-label = "Direction"
+label = "方向"
 type = "enum"
 min = 0
 max = 3
@@ -20,7 +20,7 @@ labels = ["Left to Right", "Right to Left", "Top to Bottom", "Bottom to Top"]
 
 [[param]]
 key = "softness"
-label = "Softness"
+label = "边缘柔化"
 min = 0
 max = 100
 default = 20
